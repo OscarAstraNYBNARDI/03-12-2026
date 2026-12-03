@@ -27,7 +27,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Check page has a title
-        run: grep -q "<title>" index.html
+        run: grep -q "НЕТ_ТАКОГО_ТЕКСТА" index.htmll
 
   deploy:
     needs: [build, test]
