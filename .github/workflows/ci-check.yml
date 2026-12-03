@@ -34,11 +34,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Deploy only after checks
-        run: echo "Deploy step: build and tests passed"
+        run: echo "Deploy step - build and tests passed"
 
   smoke-test:
     needs: deploy
     runs-on: ubuntu-latest
     steps:
       - name: Check site is available
-        run: curl -fsS --retry 5 --retry-delay 10 --retry-all-errors https://oscarastranybnardi.github.io/02-12-2026_ilya/ -o /dev/null
+        run: curl -fsS --retry 5 --retry-delay 10 --retry-all-errors https://oscarastranybnardi.github.io/03-12-2026/ -o /dev/null
